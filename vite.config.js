@@ -1,3 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-export default defineConfig({plugins:[react()],base:process.env.GITHUB_PAGES === 'true' ? '/abdalla-ibrahim-exams/' : '/',build:{outDir:'dist'}});
+
+export default defineConfig({
+  plugins: [react()],
+  base: '/abdalla-ibrahim-secondry/'
+});
