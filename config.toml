@@ -1,0 +1,7 @@
+project_id = "abdalla-ibrahim-exams"
+[functions.student-results]
+verify_jwt = false
+[functions.teacher-api]
+verify_jwt = false
+[functions.teacher-admin]
+verify_jwt = false
